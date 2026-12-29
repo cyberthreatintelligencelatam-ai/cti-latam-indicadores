@@ -4,7 +4,7 @@ Indicadores y datos estructurados de las investigaciones de [Cyber Threat Intell
 
 | Caso | Fecha | Informe | DOI |
 |---|---|---|---|
-| [CTI-LATAM-2026-TROPADOBRUXO-001](CTI-LATAM-2026-TROPADOBRUXO-001/) · Tropa do Bruxo / CFriend | 29/12/2026 | [Nota](https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/) | [10.5281/zenodo.25772458](https://doi.org/10.5281/zenodo.25772458) |
+| [CTI-LATAM-2026-TROPADOBRUXO-001](CTI-LATAM-2026-TROPADOBRUXO-001/) · Tropa do Bruxo / CFriend, troyano bancario | 29/12/2026 | [Nota](https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/) | [10.5281/zenodo.25772458](https://doi.org/10.5281/zenodo.25772458) |
 
 ## Antes de usar los datos
 
