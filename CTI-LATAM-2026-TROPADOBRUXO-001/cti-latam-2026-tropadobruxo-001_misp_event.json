@@ -1,0 +1,247 @@
+{
+  "Event": {
+    "uuid": "b0db9072-cbd5-5dbd-87f8-952040adbcb1",
+    "info": "CTI-LATAM-2026-TROPADOBRUXO-001 | Tropa do Bruxo / CFriend: falso módulo de Caixa y troyano bancario",
+    "date": "2026-12-29",
+    "distribution": 3,
+    "threat_level_id": 2,
+    "analysis": 2,
+    "published": false,
+    "Orgc": {
+      "name": "Cyber Threat Intelligence LATAM",
+      "uuid": "953a61fb-d281-53ed-9c89-d939622cda2a"
+    },
+    "Tag": [
+      {
+        "name": "tlp:clear"
+      },
+      {
+        "name": "type:OSINT"
+      },
+      {
+        "name": "license:cc0-1.0"
+      },
+      {
+        "name": "cti-latam:caso=\"CTI-LATAM-2026-TROPADOBRUXO-001\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Impersonation - T1684.001\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Malicious File - T1204.002\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Remote Access Tools - T1219\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Screen Capture - T1113\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Audio Capture - T1123\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Video Capture - T1125\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"GUI Input Capture - T1056.002\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Clipboard Data - T1115\""
+      },
+      {
+        "name": "misp-galaxy:mitre-attack-pattern=\"Non-Standard Port - T1571\""
+      }
+    ],
+    "Attribute": [
+      {
+        "uuid": "c50ba9d2-97dc-52b0-9d7b-beb277d6a7f7",
+        "type": "link",
+        "category": "External analysis",
+        "value": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/",
+        "to_ids": false,
+        "disable_correlation": true,
+        "comment": "Nota pública"
+      },
+      {
+        "uuid": "9405b837-e02f-554f-83e5-5b4677e589f2",
+        "type": "link",
+        "category": "External analysis",
+        "value": "https://hunt.io",
+        "to_ids": false,
+        "disable_correlation": true,
+        "comment": "Fuente de los datos de infraestructura"
+      },
+      {
+        "uuid": "47b5f157-c2dd-5c2b-a691-a019d2cc3719",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "185.101.104.141",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "Carpeta del kit, página falsa de Caixa y copia de Sicredi. Dirección IP: el uso puede cambiar de manos."
+      },
+      {
+        "uuid": "7bdc9d34-ea6e-5e83-a529-b3d1533e3a30",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "82.153.205.224",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "Servidor de control: panel en el puerto 8080 y agentes en el 8880. Dirección IP: el uso puede cambiar de manos."
+      },
+      {
+        "uuid": "7ecbb090-b135-564a-9f4f-e5e622fa5a5f",
+        "type": "ip-dst",
+        "category": "Network activity",
+        "value": "167.114.62.230",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "Servidor anterior del panel, nombrado en los archivos del kit. Dirección IP: el uso puede cambiar de manos."
+      },
+      {
+        "uuid": "313bc23b-0a67-5b4d-8f9f-dd75152ee065",
+        "type": "uri",
+        "category": "Network activity",
+        "value": "/caixa/ACESSO/",
+        "to_ids": false,
+        "disable_correlation": true,
+        "comment": "Página falsa de Caixa. Ruta en 185.101.104[.]141."
+      },
+      {
+        "uuid": "1e8e5403-3e6c-58a6-9862-32cc004cb6d0",
+        "type": "uri",
+        "category": "Network activity",
+        "value": "/relay_public_internet.txt",
+        "to_ids": false,
+        "disable_correlation": true,
+        "comment": "Dirección que consulta el agente. Patrón de ruta, sin host fijo."
+      },
+      {
+        "uuid": "f4229481-b4a3-5ce0-8798-9e10f5bf890c",
+        "type": "user-agent",
+        "category": "Network activity",
+        "value": "CaixamoduloclienteDIAG1",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "Agente de usuario del envío a /diag.php. Cadena propia del kit."
+      },
+      {
+        "uuid": "8e5d5cec-39ba-53e0-a053-1dd22b73df6b",
+        "type": "filename",
+        "category": "Artifacts dropped",
+        "value": "%LOCALAPPDATA%\\ClienteCaixa",
+        "to_ids": false,
+        "disable_correlation": true,
+        "comment": "Instalación en el equipo. Carpeta creada por CHATPJ.bat."
+      },
+      {
+        "uuid": "ec2272fc-057f-5109-bd2b-8db63385bf03",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "b8c3be3d27cfae7298ed3a90d250636c2628f0dde4a34fd747fe4ddc0fb2be04",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "CHATPJ.zip. El generador cambia el programa en cada paquete: el hash dura poco."
+      },
+      {
+        "uuid": "93499e12-a720-58a0-ae25-9db945ded385",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "cd29f684686174232d5d0929d952b38c1541e9ae21f02194539bf7d3668b7a61",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "CHATPJ.bat. El generador cambia el programa en cada paquete: el hash dura poco."
+      },
+      {
+        "uuid": "ce20ef6d-8ab3-54f8-89da-1a33c35221eb",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "0c1664392ba704a3298de53f336f7ff7caf0667dc77293d6ea3861ee01ce318a",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "Cliente_Onvo03_x64.zip. El generador cambia el programa en cada paquete: el hash dura poco."
+      },
+      {
+        "uuid": "e63eb30a-9b6b-5b34-a40b-a8a0923f447d",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "f7692259701e49b267f6ef0ecf5da95b0b5c056e4338767a1c38607d187bd265",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "Cliente_Test_Caixa_x64.zip. El generador cambia el programa en cada paquete: el hash dura poco."
+      },
+      {
+        "uuid": "4eac50fa-c41a-5357-8673-bd04ee2ce314",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "55ac32e116f24992d1e5824c7e95dee18a18acd74c294796eb95064ae1f1b2bf",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "Cliente_Test_Caixa_x64.zip. El generador cambia el programa en cada paquete: el hash dura poco."
+      },
+      {
+        "uuid": "f4ec5697-e88c-5c0b-a151-b0d3d21f3a2d",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "ad176f80b5029491637ffb1f719ebd7d486c3a828737e8c1939b184f6ebc9f3f",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "Cliente_Test_Caixa_x64.zip. El generador cambia el programa en cada paquete: el hash dura poco."
+      },
+      {
+        "uuid": "b9236ed6-99b0-56d1-9b8c-2febc613d292",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "41074b9df38d9e9e341a4c278fbd0f2ecbac829765db9d5c6507f6de7ddda06f",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "MODULO CHAT PJ.exe. El generador cambia el programa en cada paquete: el hash dura poco."
+      },
+      {
+        "uuid": "737d9459-ce5a-5961-a163-52af57d5da5d",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "8645576714f293f283900ddec6a7f56e050a3d310c9906455bcebed4d679407a",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "caixa_agent.exe. El generador cambia el programa en cada paquete: el hash dura poco."
+      },
+      {
+        "uuid": "efdb9e69-0232-54cd-b7f9-62a1243652ef",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "7402f10a857cbc75800b79c71d52285b1a6e6c4758b69b32c5a339f14920be68",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "caixa_agent.exe. El generador cambia el programa en cada paquete: el hash dura poco."
+      },
+      {
+        "uuid": "204a39ae-fbd3-5172-9660-8e0572a479f4",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "d4787e531664209267424edfdd922f17b8fe21d67623361a4253711d891cd4da",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "relay_client.dll. El generador cambia el programa en cada paquete: el hash dura poco."
+      },
+      {
+        "uuid": "8c7e5cb8-a7b0-5ae3-bfec-f9482467ac6a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "a26910852e49b44a68f6d2b7badaba2127b875acf94d7eff9a5d9c6a691ebde6",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "hook.dll. El generador cambia el programa en cada paquete: el hash dura poco."
+      },
+      {
+        "uuid": "3a5105c8-3753-5995-9038-414fa5bbc6c9",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "value": "9799a0f3d9048d30e40d3be3e8e007a3efb00f6ac063f254b3a92687680782be",
+        "to_ids": true,
+        "disable_correlation": false,
+        "comment": "OperadorRelay.dll (servidor). El generador cambia el programa en cada paquete: el hash dura poco."
+      }
+    ]
+  }
+}

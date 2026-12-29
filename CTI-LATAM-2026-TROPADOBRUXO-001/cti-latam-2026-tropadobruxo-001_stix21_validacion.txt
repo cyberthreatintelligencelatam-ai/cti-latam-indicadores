@@ -1,0 +1,94 @@
+================================================================================
+[-] Results for: cti-latam-2026-tropadobruxo-001_stix21.json
+[+] STIX JSON: Valid
+    [!] Warning: bundle--eb172e43-34f0-5c76-b4a2-9c99252ce8d6: {103} Given ID value bundle--eb172e43-34f0-5c76-b4a2-9c99252ce8d6 is not a valid UUIDv4 ID.
+    [!] Warning: marking-definition--08342965-c18e-5329-a8de-4d05919e92d8: {103} Given ID value marking-definition--08342965-c18e-5329-a8de-4d05919e92d8 is not a valid UUIDv4 ID.
+    [!] Warning: identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e: {103} Given ID value identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e is not a valid UUIDv4 ID.
+    [!] Warning: malware--6872bea5-09df-5ab3-964a-c88623810646: {103} Given ID value malware--6872bea5-09df-5ab3-964a-c88623810646 is not a valid UUIDv4 ID.
+    [!] Warning: malware--6872bea5-09df-5ab3-964a-c88623810646: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: attack-pattern--1748c82b-2fa7-5a8d-8ad4-5b2c47dff52f: {103} Given ID value attack-pattern--1748c82b-2fa7-5a8d-8ad4-5b2c47dff52f is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--1748c82b-2fa7-5a8d-8ad4-5b2c47dff52f: {302} External reference 'mitre-attack' has a URL but no hash.
+    [!] Warning: relationship--1473eaa4-c629-57ab-851d-1efd46a54bf5: {103} Given ID value relationship--1473eaa4-c629-57ab-851d-1efd46a54bf5 is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--0e6c43b8-0455-5936-9434-c4c951a6de59: {103} Given ID value attack-pattern--0e6c43b8-0455-5936-9434-c4c951a6de59 is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--0e6c43b8-0455-5936-9434-c4c951a6de59: {302} External reference 'mitre-attack' has a URL but no hash.
+    [!] Warning: relationship--4d78968f-ae51-52cc-8e9f-428353f01e8e: {103} Given ID value relationship--4d78968f-ae51-52cc-8e9f-428353f01e8e is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--8383e433-4d3a-51ac-8d31-41ba8431de00: {103} Given ID value attack-pattern--8383e433-4d3a-51ac-8d31-41ba8431de00 is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--8383e433-4d3a-51ac-8d31-41ba8431de00: {302} External reference 'mitre-attack' has a URL but no hash.
+    [!] Warning: relationship--9eda4f49-1245-5bc2-a0a5-910f9535ded1: {103} Given ID value relationship--9eda4f49-1245-5bc2-a0a5-910f9535ded1 is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--71bb51c5-e6e3-512c-b34c-228032224cae: {103} Given ID value attack-pattern--71bb51c5-e6e3-512c-b34c-228032224cae is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--71bb51c5-e6e3-512c-b34c-228032224cae: {302} External reference 'mitre-attack' has a URL but no hash.
+    [!] Warning: relationship--708a87d2-d180-5c2d-8108-aa867756be86: {103} Given ID value relationship--708a87d2-d180-5c2d-8108-aa867756be86 is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--94a2032b-5ef9-5fb5-abe2-64672a17f0c7: {103} Given ID value attack-pattern--94a2032b-5ef9-5fb5-abe2-64672a17f0c7 is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--94a2032b-5ef9-5fb5-abe2-64672a17f0c7: {302} External reference 'mitre-attack' has a URL but no hash.
+    [!] Warning: relationship--88d9ee80-9294-5992-833e-b9b42681c20c: {103} Given ID value relationship--88d9ee80-9294-5992-833e-b9b42681c20c is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--1aaea10c-877d-55af-92c3-eca57b74fc69: {103} Given ID value attack-pattern--1aaea10c-877d-55af-92c3-eca57b74fc69 is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--1aaea10c-877d-55af-92c3-eca57b74fc69: {302} External reference 'mitre-attack' has a URL but no hash.
+    [!] Warning: relationship--a696e03e-57ad-56c4-9153-a6672c158e75: {103} Given ID value relationship--a696e03e-57ad-56c4-9153-a6672c158e75 is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--2d2dd725-37ad-5ca3-80d3-09b2a9bccb83: {103} Given ID value attack-pattern--2d2dd725-37ad-5ca3-80d3-09b2a9bccb83 is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--2d2dd725-37ad-5ca3-80d3-09b2a9bccb83: {302} External reference 'mitre-attack' has a URL but no hash.
+    [!] Warning: relationship--7ac57300-a1ad-57cd-9185-754b92999c6d: {103} Given ID value relationship--7ac57300-a1ad-57cd-9185-754b92999c6d is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--3bc66076-7e3a-534c-82af-07b9b8edf0da: {103} Given ID value attack-pattern--3bc66076-7e3a-534c-82af-07b9b8edf0da is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--3bc66076-7e3a-534c-82af-07b9b8edf0da: {302} External reference 'mitre-attack' has a URL but no hash.
+    [!] Warning: relationship--4df1c700-b597-52c1-be77-3fd8eaf27a01: {103} Given ID value relationship--4df1c700-b597-52c1-be77-3fd8eaf27a01 is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--58c87e46-14de-5ee0-aaf0-86d3c62e6b4a: {103} Given ID value attack-pattern--58c87e46-14de-5ee0-aaf0-86d3c62e6b4a is not a valid UUIDv4 ID.
+    [!] Warning: attack-pattern--58c87e46-14de-5ee0-aaf0-86d3c62e6b4a: {302} External reference 'mitre-attack' has a URL but no hash.
+    [!] Warning: relationship--ed67c1da-62b7-50a9-a01b-5634d1834d6a: {103} Given ID value relationship--ed67c1da-62b7-50a9-a01b-5634d1834d6a is not a valid UUIDv4 ID.
+    [!] Warning: indicator--2c1e441a-6a05-5192-b363-f0c10a88d712: {103} Given ID value indicator--2c1e441a-6a05-5192-b363-f0c10a88d712 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--2c1e441a-6a05-5192-b363-f0c10a88d712: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--901d7dbc-4f63-5942-9f4e-2af691cb58e1: {103} Given ID value relationship--901d7dbc-4f63-5942-9f4e-2af691cb58e1 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--addea10b-a87e-5c9b-b9b4-13f0dcfc6ee6: {103} Given ID value indicator--addea10b-a87e-5c9b-b9b4-13f0dcfc6ee6 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--addea10b-a87e-5c9b-b9b4-13f0dcfc6ee6: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--50bf9645-a4ec-5a33-80d1-5235a4359251: {103} Given ID value relationship--50bf9645-a4ec-5a33-80d1-5235a4359251 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--16de5ec6-0ec6-5c1d-bb2a-a86314d2572c: {103} Given ID value indicator--16de5ec6-0ec6-5c1d-bb2a-a86314d2572c is not a valid UUIDv4 ID.
+    [!] Warning: indicator--16de5ec6-0ec6-5c1d-bb2a-a86314d2572c: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--0d91ebeb-e635-572f-9b74-a26e390259ef: {103} Given ID value relationship--0d91ebeb-e635-572f-9b74-a26e390259ef is not a valid UUIDv4 ID.
+    [!] Warning: indicator--451c1758-5dea-563b-b5b9-7b000f80ae93: {103} Given ID value indicator--451c1758-5dea-563b-b5b9-7b000f80ae93 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--451c1758-5dea-563b-b5b9-7b000f80ae93: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--33352de0-1e28-592d-99d0-0807afe4f3a3: {103} Given ID value relationship--33352de0-1e28-592d-99d0-0807afe4f3a3 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--bf88558a-ff7c-57ef-93a2-3a859b974eca: {103} Given ID value indicator--bf88558a-ff7c-57ef-93a2-3a859b974eca is not a valid UUIDv4 ID.
+    [!] Warning: indicator--bf88558a-ff7c-57ef-93a2-3a859b974eca: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--78b27e02-9e9e-5fba-88c5-03e26ec80053: {103} Given ID value relationship--78b27e02-9e9e-5fba-88c5-03e26ec80053 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--5d7bce4b-fefa-56e1-9409-2f0b020fd19c: {103} Given ID value indicator--5d7bce4b-fefa-56e1-9409-2f0b020fd19c is not a valid UUIDv4 ID.
+    [!] Warning: indicator--5d7bce4b-fefa-56e1-9409-2f0b020fd19c: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--f7b68de4-cb8c-53c1-bbd4-1ed707428955: {103} Given ID value relationship--f7b68de4-cb8c-53c1-bbd4-1ed707428955 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--e8e74705-ebfb-5373-8ded-0c3f5f662570: {103} Given ID value indicator--e8e74705-ebfb-5373-8ded-0c3f5f662570 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--e8e74705-ebfb-5373-8ded-0c3f5f662570: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--76bd2ce1-cfc6-52d9-b541-9ff977397636: {103} Given ID value relationship--76bd2ce1-cfc6-52d9-b541-9ff977397636 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--515ad3e6-72c1-5395-8203-ebf2132a00b4: {103} Given ID value indicator--515ad3e6-72c1-5395-8203-ebf2132a00b4 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--515ad3e6-72c1-5395-8203-ebf2132a00b4: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--17c01b52-bfc2-516c-b558-a294e7a6c463: {103} Given ID value relationship--17c01b52-bfc2-516c-b558-a294e7a6c463 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--5bc2ed51-221b-59b3-8aae-96b4b178bd22: {103} Given ID value indicator--5bc2ed51-221b-59b3-8aae-96b4b178bd22 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--5bc2ed51-221b-59b3-8aae-96b4b178bd22: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--ecb1f9c4-64a4-5546-8694-239960519f98: {103} Given ID value relationship--ecb1f9c4-64a4-5546-8694-239960519f98 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--9259fb61-787a-58d1-99e0-2e40bc38df08: {103} Given ID value indicator--9259fb61-787a-58d1-99e0-2e40bc38df08 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--9259fb61-787a-58d1-99e0-2e40bc38df08: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--1f1a7b7a-a633-5f3c-9ec9-946ea8194136: {103} Given ID value relationship--1f1a7b7a-a633-5f3c-9ec9-946ea8194136 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--edd81174-a34e-53c6-8b14-5220ea0123c0: {103} Given ID value indicator--edd81174-a34e-53c6-8b14-5220ea0123c0 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--edd81174-a34e-53c6-8b14-5220ea0123c0: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--7ba0849e-1d6c-583a-9e90-5964dafddd27: {103} Given ID value relationship--7ba0849e-1d6c-583a-9e90-5964dafddd27 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--4f6dd73b-8da1-57d2-a4b8-91b99e639e6b: {103} Given ID value indicator--4f6dd73b-8da1-57d2-a4b8-91b99e639e6b is not a valid UUIDv4 ID.
+    [!] Warning: indicator--4f6dd73b-8da1-57d2-a4b8-91b99e639e6b: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--223acf3b-e5bf-59d3-9f18-52b175855068: {103} Given ID value relationship--223acf3b-e5bf-59d3-9f18-52b175855068 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--3790ff2d-ca4e-56ef-8319-35e6150e546c: {103} Given ID value indicator--3790ff2d-ca4e-56ef-8319-35e6150e546c is not a valid UUIDv4 ID.
+    [!] Warning: indicator--3790ff2d-ca4e-56ef-8319-35e6150e546c: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--8cd292a8-8aa7-5ce8-942a-e5591e0d7224: {103} Given ID value relationship--8cd292a8-8aa7-5ce8-942a-e5591e0d7224 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--53b51d79-caef-5d07-b64f-8399c25eaae4: {103} Given ID value indicator--53b51d79-caef-5d07-b64f-8399c25eaae4 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--53b51d79-caef-5d07-b64f-8399c25eaae4: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--34157eb2-6f58-5d15-9559-6ebc616be717: {103} Given ID value relationship--34157eb2-6f58-5d15-9559-6ebc616be717 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--0cf3f786-4612-5a5d-9027-acbd8df64e49: {103} Given ID value indicator--0cf3f786-4612-5a5d-9027-acbd8df64e49 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--0cf3f786-4612-5a5d-9027-acbd8df64e49: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--b5a61e8e-e44d-5b30-9df7-6be06ed3a68e: {103} Given ID value relationship--b5a61e8e-e44d-5b30-9df7-6be06ed3a68e is not a valid UUIDv4 ID.
+    [!] Warning: indicator--5682a70f-7730-5ae8-b5c1-8d38129f1150: {103} Given ID value indicator--5682a70f-7730-5ae8-b5c1-8d38129f1150 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--5682a70f-7730-5ae8-b5c1-8d38129f1150: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--3af46661-c72b-58c3-96ef-c1d572ba98cc: {103} Given ID value relationship--3af46661-c72b-58c3-96ef-c1d572ba98cc is not a valid UUIDv4 ID.
+    [!] Warning: indicator--dec5e90b-54a9-5ceb-b4a9-afc8f5517aea: {103} Given ID value indicator--dec5e90b-54a9-5ceb-b4a9-afc8f5517aea is not a valid UUIDv4 ID.
+    [!] Warning: indicator--dec5e90b-54a9-5ceb-b4a9-afc8f5517aea: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--0db623c1-5839-5ecb-af61-fc538bf71788: {103} Given ID value relationship--0db623c1-5839-5ecb-af61-fc538bf71788 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--20989eb4-e55e-5310-bf4f-aff5719c01f6: {103} Given ID value indicator--20989eb4-e55e-5310-bf4f-aff5719c01f6 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--20989eb4-e55e-5310-bf4f-aff5719c01f6: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--b26d4873-7c03-5759-81e9-d56ffd95bb82: {103} Given ID value relationship--b26d4873-7c03-5759-81e9-d56ffd95bb82 is not a valid UUIDv4 ID.
+    [!] Warning: indicator--6704cac0-4037-5ebd-afcd-936e11462cae: {103} Given ID value indicator--6704cac0-4037-5ebd-afcd-936e11462cae is not a valid UUIDv4 ID.
+    [!] Warning: indicator--6704cac0-4037-5ebd-afcd-936e11462cae: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.
+    [!] Warning: relationship--f28d26fa-f736-5104-a798-19050f304401: {103} Given ID value relationship--f28d26fa-f736-5104-a798-19050f304401 is not a valid UUIDv4 ID.
+    [!] Warning: report--9b08b550-efb2-58d0-8710-51fc350aff60: {103} Given ID value report--9b08b550-efb2-58d0-8710-51fc350aff60 is not a valid UUIDv4 ID.
+    [!] Warning: report--9b08b550-efb2-58d0-8710-51fc350aff60: {302} External reference 'Cyber Threat Intelligence LATAM' has a URL but no hash.

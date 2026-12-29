@@ -1,0 +1,1353 @@
+{
+  "type": "bundle",
+  "id": "bundle--eb172e43-34f0-5c76-b4a2-9c99252ce8d6",
+  "objects": [
+    {
+      "type": "marking-definition",
+      "spec_version": "2.1",
+      "id": "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+      "created": "2022-10-01T00:00:00.000Z",
+      "name": "TLP:CLEAR",
+      "extensions": {
+        "extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d": {
+          "extension_type": "property-extension",
+          "tlp_2_0": "clear"
+        }
+      }
+    },
+    {
+      "type": "marking-definition",
+      "spec_version": "2.1",
+      "id": "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8",
+      "created": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "definition_type": "statement",
+      "definition": {
+        "statement": "CC0 1.0 Universal. https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "created": "2026-12-01T03:43:20.000Z",
+      "modified": "2026-12-02T18:09:01.000Z",
+      "name": "Cyber Threat Intelligence LATAM",
+      "identity_class": "organization",
+      "contact_information": "contacto@cyberthreatintelligence.lat"
+    },
+    {
+      "type": "malware",
+      "spec_version": "2.1",
+      "id": "malware--6872bea5-09df-5ab3-964a-c88623810646",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "Tropa do Bruxo",
+      "aliases": [
+        "CFriend",
+        "Tropa do Lemer"
+      ],
+      "is_family": true,
+      "malware_types": [
+        "trojan",
+        "remote-access-trojan"
+      ],
+      "description": "Kit de fraude bancario con control remoto, pantallas de espera, pedido de claves y reemplazo de claves Pix. Señuelos observados: Caixa y Sicredi. Sin víctimas confirmadas.",
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--1748c82b-2fa7-5a8d-8ad4-5b2c47dff52f",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "Impersonation",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1684.001",
+          "url": "https://attack.mitre.org/techniques/T1684/001/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1473eaa4-c629-57ab-851d-1efd46a54bf5",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "uses",
+      "source_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646",
+      "target_ref": "attack-pattern--1748c82b-2fa7-5a8d-8ad4-5b2c47dff52f"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--0e6c43b8-0455-5936-9434-c4c951a6de59",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "Malicious File",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1204.002",
+          "url": "https://attack.mitre.org/techniques/T1204/002/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4d78968f-ae51-52cc-8e9f-428353f01e8e",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "uses",
+      "source_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646",
+      "target_ref": "attack-pattern--0e6c43b8-0455-5936-9434-c4c951a6de59"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--8383e433-4d3a-51ac-8d31-41ba8431de00",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "Remote Access Tools",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1219",
+          "url": "https://attack.mitre.org/techniques/T1219/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9eda4f49-1245-5bc2-a0a5-910f9535ded1",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "uses",
+      "source_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646",
+      "target_ref": "attack-pattern--8383e433-4d3a-51ac-8d31-41ba8431de00"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--71bb51c5-e6e3-512c-b34c-228032224cae",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "Screen Capture",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1113",
+          "url": "https://attack.mitre.org/techniques/T1113/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--708a87d2-d180-5c2d-8108-aa867756be86",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "uses",
+      "source_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646",
+      "target_ref": "attack-pattern--71bb51c5-e6e3-512c-b34c-228032224cae"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--94a2032b-5ef9-5fb5-abe2-64672a17f0c7",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "Audio Capture",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1123",
+          "url": "https://attack.mitre.org/techniques/T1123/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--88d9ee80-9294-5992-833e-b9b42681c20c",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "uses",
+      "source_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646",
+      "target_ref": "attack-pattern--94a2032b-5ef9-5fb5-abe2-64672a17f0c7"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--1aaea10c-877d-55af-92c3-eca57b74fc69",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "Video Capture",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125",
+          "url": "https://attack.mitre.org/techniques/T1125/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a696e03e-57ad-56c4-9153-a6672c158e75",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "uses",
+      "source_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646",
+      "target_ref": "attack-pattern--1aaea10c-877d-55af-92c3-eca57b74fc69"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--2d2dd725-37ad-5ca3-80d3-09b2a9bccb83",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "GUI Input Capture",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1056.002",
+          "url": "https://attack.mitre.org/techniques/T1056/002/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7ac57300-a1ad-57cd-9185-754b92999c6d",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "uses",
+      "source_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646",
+      "target_ref": "attack-pattern--2d2dd725-37ad-5ca3-80d3-09b2a9bccb83"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--3bc66076-7e3a-534c-82af-07b9b8edf0da",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "Clipboard Data",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1115",
+          "url": "https://attack.mitre.org/techniques/T1115/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4df1c700-b597-52c1-be77-3fd8eaf27a01",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "uses",
+      "source_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646",
+      "target_ref": "attack-pattern--3bc66076-7e3a-534c-82af-07b9b8edf0da"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--58c87e46-14de-5ee0-aaf0-86d3c62e6b4a",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "Non-Standard Port",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1571",
+          "url": "https://attack.mitre.org/techniques/T1571/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ed67c1da-62b7-50a9-a01b-5634d1834d6a",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "uses",
+      "source_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646",
+      "target_ref": "attack-pattern--58c87e46-14de-5ee0-aaf0-86d3c62e6b4a"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c1e441a-6a05-5192-b363-f0c10a88d712",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "ipv4: 185.101.104[.]141",
+      "description": "Carpeta del kit, página falsa de Caixa y copia de Sicredi. Dirección IP: el uso puede cambiar de manos.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '185.101.104.141']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--901d7dbc-4f63-5942-9f4e-2af691cb58e1",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--2c1e441a-6a05-5192-b363-f0c10a88d712",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--addea10b-a87e-5c9b-b9b4-13f0dcfc6ee6",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "ipv4: 82.153.205[.]224",
+      "description": "Servidor de control: panel en el puerto 8080 y agentes en el 8880. Dirección IP: el uso puede cambiar de manos.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '82.153.205.224']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--50bf9645-a4ec-5a33-80d1-5235a4359251",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--addea10b-a87e-5c9b-b9b4-13f0dcfc6ee6",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16de5ec6-0ec6-5c1d-bb2a-a86314d2572c",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "ipv4: 167.114.62[.]230",
+      "description": "Servidor anterior del panel, nombrado en los archivos del kit. Dirección IP: el uso puede cambiar de manos.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '167.114.62.230']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 50,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0d91ebeb-e635-572f-9b74-a26e390259ef",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--16de5ec6-0ec6-5c1d-bb2a-a86314d2572c",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--451c1758-5dea-563b-b5b9-7b000f80ae93",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "ruta: /caixa/ACESSO/",
+      "description": "Página falsa de Caixa. Ruta en 185.101.104[.]141.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value LIKE 'http://185.101.104.141/caixa/ACESSO/%']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--33352de0-1e28-592d-99d0-0807afe4f3a3",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--451c1758-5dea-563b-b5b9-7b000f80ae93",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bf88558a-ff7c-57ef-93a2-3a859b974eca",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "ruta: /relay_public_internet.txt",
+      "description": "Dirección que consulta el agente. Patrón de ruta, sin host fijo.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value LIKE '%/relay_public_internet.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--78b27e02-9e9e-5fba-88c5-03e26ec80053",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--bf88558a-ff7c-57ef-93a2-3a859b974eca",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5d7bce4b-fefa-56e1-9409-2f0b020fd19c",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "user-agent: CaixamoduloclienteDIAG1",
+      "description": "Agente de usuario del envío a /diag.php. Cadena propia del kit.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' = 'CaixamoduloclienteDIAG1']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f7b68de4-cb8c-53c1-bbd4-1ed707428955",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--5d7bce4b-fefa-56e1-9409-2f0b020fd19c",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e8e74705-ebfb-5373-8ded-0c3f5f662570",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "carpeta: %LOCALAPPDATA%\\ClienteCaixa",
+      "description": "Instalación en el equipo. Carpeta creada por CHATPJ.bat.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[directory:path LIKE '%\\\\AppData\\\\Local\\\\ClienteCaixa']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--76bd2ce1-cfc6-52d9-b541-9ff977397636",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--e8e74705-ebfb-5373-8ded-0c3f5f662570",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--515ad3e6-72c1-5395-8203-ebf2132a00b4",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: CHATPJ.zip",
+      "description": "CHATPJ.zip. El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'b8c3be3d27cfae7298ed3a90d250636c2628f0dde4a34fd747fe4ddc0fb2be04']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--17c01b52-bfc2-516c-b558-a294e7a6c463",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--515ad3e6-72c1-5395-8203-ebf2132a00b4",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5bc2ed51-221b-59b3-8aae-96b4b178bd22",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: CHATPJ.bat",
+      "description": "CHATPJ.bat. El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'cd29f684686174232d5d0929d952b38c1541e9ae21f02194539bf7d3668b7a61']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ecb1f9c4-64a4-5546-8694-239960519f98",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--5bc2ed51-221b-59b3-8aae-96b4b178bd22",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9259fb61-787a-58d1-99e0-2e40bc38df08",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: Cliente_Onvo03_x64.zip",
+      "description": "Cliente_Onvo03_x64.zip. El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '0c1664392ba704a3298de53f336f7ff7caf0667dc77293d6ea3861ee01ce318a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1f1a7b7a-a633-5f3c-9ec9-946ea8194136",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--9259fb61-787a-58d1-99e0-2e40bc38df08",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--edd81174-a34e-53c6-8b14-5220ea0123c0",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: Cliente_Test_Caixa_x64.zip",
+      "description": "Cliente_Test_Caixa_x64.zip. El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'f7692259701e49b267f6ef0ecf5da95b0b5c056e4338767a1c38607d187bd265']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7ba0849e-1d6c-583a-9e90-5964dafddd27",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--edd81174-a34e-53c6-8b14-5220ea0123c0",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4f6dd73b-8da1-57d2-a4b8-91b99e639e6b",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: Cliente_Test_Caixa_x64.zip",
+      "description": "Cliente_Test_Caixa_x64.zip. El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '55ac32e116f24992d1e5824c7e95dee18a18acd74c294796eb95064ae1f1b2bf']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--223acf3b-e5bf-59d3-9f18-52b175855068",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--4f6dd73b-8da1-57d2-a4b8-91b99e639e6b",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3790ff2d-ca4e-56ef-8319-35e6150e546c",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: Cliente_Test_Caixa_x64.zip",
+      "description": "Cliente_Test_Caixa_x64.zip. El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'ad176f80b5029491637ffb1f719ebd7d486c3a828737e8c1939b184f6ebc9f3f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8cd292a8-8aa7-5ce8-942a-e5591e0d7224",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--3790ff2d-ca4e-56ef-8319-35e6150e546c",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53b51d79-caef-5d07-b64f-8399c25eaae4",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: MODULO CHAT PJ.exe",
+      "description": "MODULO CHAT PJ.exe. El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '41074b9df38d9e9e341a4c278fbd0f2ecbac829765db9d5c6507f6de7ddda06f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--34157eb2-6f58-5d15-9559-6ebc616be717",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--53b51d79-caef-5d07-b64f-8399c25eaae4",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0cf3f786-4612-5a5d-9027-acbd8df64e49",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: caixa_agent.exe",
+      "description": "caixa_agent.exe. El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '8645576714f293f283900ddec6a7f56e050a3d310c9906455bcebed4d679407a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b5a61e8e-e44d-5b30-9df7-6be06ed3a68e",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--0cf3f786-4612-5a5d-9027-acbd8df64e49",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5682a70f-7730-5ae8-b5c1-8d38129f1150",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: caixa_agent.exe",
+      "description": "caixa_agent.exe. El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '7402f10a857cbc75800b79c71d52285b1a6e6c4758b69b32c5a339f14920be68']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3af46661-c72b-58c3-96ef-c1d572ba98cc",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--5682a70f-7730-5ae8-b5c1-8d38129f1150",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dec5e90b-54a9-5ceb-b4a9-afc8f5517aea",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: relay_client.dll",
+      "description": "relay_client.dll. El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'd4787e531664209267424edfdd922f17b8fe21d67623361a4253711d891cd4da']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0db623c1-5839-5ecb-af61-fc538bf71788",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--dec5e90b-54a9-5ceb-b4a9-afc8f5517aea",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20989eb4-e55e-5310-bf4f-aff5719c01f6",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: hook.dll",
+      "description": "hook.dll. El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'a26910852e49b44a68f6d2b7badaba2127b875acf94d7eff9a5d9c6a691ebde6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b26d4873-7c03-5759-81e9-d56ffd95bb82",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--20989eb4-e55e-5310-bf4f-aff5719c01f6",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6704cac0-4037-5ebd-afcd-936e11462cae",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "sha256: OperadorRelay.dll (servidor)",
+      "description": "OperadorRelay.dll (servidor). El generador cambia el programa en cada paquete: el hash dura poco.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = '9799a0f3d9048d30e40d3be3e8e007a3efb00f6ac063f254b3a92687680782be']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-28T00:00:00.000Z",
+      "confidence": 85,
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f28d26fa-f736-5104-a798-19050f304401",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--6704cac0-4037-5ebd-afcd-936e11462cae",
+      "target_ref": "malware--6872bea5-09df-5ab3-964a-c88623810646"
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--9b08b550-efb2-58d0-8710-51fc350aff60",
+      "created": "2026-12-29T23:10:00.000Z",
+      "modified": "2026-12-29T23:10:00.000Z",
+      "created_by_ref": "identity--4218092a-bfb3-5c35-a2e5-669b0c69b43e",
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+        "marking-definition--08342965-c18e-5329-a8de-4d05919e92d8"
+      ],
+      "lang": "es",
+      "name": "Tropa do Bruxo: un falso módulo de Caixa para tomar el control de equipos de empresas",
+      "description": "Análisis del troyano bancario Tropa do Bruxo: página falsa de Caixa para empresas, control remoto, cambio de claves Pix, copia de Sicredi e indicadores.",
+      "report_types": [
+        "malware"
+      ],
+      "published": "2026-12-29T23:10:00.000Z",
+      "object_refs": [
+        "malware--6872bea5-09df-5ab3-964a-c88623810646",
+        "attack-pattern--1748c82b-2fa7-5a8d-8ad4-5b2c47dff52f",
+        "relationship--1473eaa4-c629-57ab-851d-1efd46a54bf5",
+        "attack-pattern--0e6c43b8-0455-5936-9434-c4c951a6de59",
+        "relationship--4d78968f-ae51-52cc-8e9f-428353f01e8e",
+        "attack-pattern--8383e433-4d3a-51ac-8d31-41ba8431de00",
+        "relationship--9eda4f49-1245-5bc2-a0a5-910f9535ded1",
+        "attack-pattern--71bb51c5-e6e3-512c-b34c-228032224cae",
+        "relationship--708a87d2-d180-5c2d-8108-aa867756be86",
+        "attack-pattern--94a2032b-5ef9-5fb5-abe2-64672a17f0c7",
+        "relationship--88d9ee80-9294-5992-833e-b9b42681c20c",
+        "attack-pattern--1aaea10c-877d-55af-92c3-eca57b74fc69",
+        "relationship--a696e03e-57ad-56c4-9153-a6672c158e75",
+        "attack-pattern--2d2dd725-37ad-5ca3-80d3-09b2a9bccb83",
+        "relationship--7ac57300-a1ad-57cd-9185-754b92999c6d",
+        "attack-pattern--3bc66076-7e3a-534c-82af-07b9b8edf0da",
+        "relationship--4df1c700-b597-52c1-be77-3fd8eaf27a01",
+        "attack-pattern--58c87e46-14de-5ee0-aaf0-86d3c62e6b4a",
+        "relationship--ed67c1da-62b7-50a9-a01b-5634d1834d6a",
+        "indicator--2c1e441a-6a05-5192-b363-f0c10a88d712",
+        "relationship--901d7dbc-4f63-5942-9f4e-2af691cb58e1",
+        "indicator--addea10b-a87e-5c9b-b9b4-13f0dcfc6ee6",
+        "relationship--50bf9645-a4ec-5a33-80d1-5235a4359251",
+        "indicator--16de5ec6-0ec6-5c1d-bb2a-a86314d2572c",
+        "relationship--0d91ebeb-e635-572f-9b74-a26e390259ef",
+        "indicator--451c1758-5dea-563b-b5b9-7b000f80ae93",
+        "relationship--33352de0-1e28-592d-99d0-0807afe4f3a3",
+        "indicator--bf88558a-ff7c-57ef-93a2-3a859b974eca",
+        "relationship--78b27e02-9e9e-5fba-88c5-03e26ec80053",
+        "indicator--5d7bce4b-fefa-56e1-9409-2f0b020fd19c",
+        "relationship--f7b68de4-cb8c-53c1-bbd4-1ed707428955",
+        "indicator--e8e74705-ebfb-5373-8ded-0c3f5f662570",
+        "relationship--76bd2ce1-cfc6-52d9-b541-9ff977397636",
+        "indicator--515ad3e6-72c1-5395-8203-ebf2132a00b4",
+        "relationship--17c01b52-bfc2-516c-b558-a294e7a6c463",
+        "indicator--5bc2ed51-221b-59b3-8aae-96b4b178bd22",
+        "relationship--ecb1f9c4-64a4-5546-8694-239960519f98",
+        "indicator--9259fb61-787a-58d1-99e0-2e40bc38df08",
+        "relationship--1f1a7b7a-a633-5f3c-9ec9-946ea8194136",
+        "indicator--edd81174-a34e-53c6-8b14-5220ea0123c0",
+        "relationship--7ba0849e-1d6c-583a-9e90-5964dafddd27",
+        "indicator--4f6dd73b-8da1-57d2-a4b8-91b99e639e6b",
+        "relationship--223acf3b-e5bf-59d3-9f18-52b175855068",
+        "indicator--3790ff2d-ca4e-56ef-8319-35e6150e546c",
+        "relationship--8cd292a8-8aa7-5ce8-942a-e5591e0d7224",
+        "indicator--53b51d79-caef-5d07-b64f-8399c25eaae4",
+        "relationship--34157eb2-6f58-5d15-9559-6ebc616be717",
+        "indicator--0cf3f786-4612-5a5d-9027-acbd8df64e49",
+        "relationship--b5a61e8e-e44d-5b30-9df7-6be06ed3a68e",
+        "indicator--5682a70f-7730-5ae8-b5c1-8d38129f1150",
+        "relationship--3af46661-c72b-58c3-96ef-c1d572ba98cc",
+        "indicator--dec5e90b-54a9-5ceb-b4a9-afc8f5517aea",
+        "relationship--0db623c1-5839-5ecb-af61-fc538bf71788",
+        "indicator--20989eb4-e55e-5310-bf4f-aff5719c01f6",
+        "relationship--b26d4873-7c03-5759-81e9-d56ffd95bb82",
+        "indicator--6704cac0-4037-5ebd-afcd-936e11462cae",
+        "relationship--f28d26fa-f736-5104-a798-19050f304401"
+      ],
+      "external_references": [
+        {
+          "source_name": "Cyber Threat Intelligence LATAM",
+          "external_id": "CTI-LATAM-2026-TROPADOBRUXO-001",
+          "url": "https://cyberthreatintelligence.lat/blog/tropa-do-bruxo-falso-modulo-caixa/"
+        },
+        {
+          "source_name": "Zenodo",
+          "url": "https://doi.org/10.5281/zenodo.25772458"
+        },
+        {
+          "source_name": "Hunt.io",
+          "url": "https://hunt.io",
+          "description": "Fuente de los datos de infraestructura"
+        }
+      ]
+    }
+  ]
+}
